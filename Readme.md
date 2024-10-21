@@ -1,4 +1,3 @@
-Pour créer un site qui propose des CTF (Capture The Flag), il y a plusieurs aspects à considérer, notamment la conception de l'interface, la création des défis, la sécurité, et la gestion des scores. Voici un plan général pour t'aider à démarrer :
 
 ### 1. **Planification et Structure du Site**
    - **Objectif du site** : Proposer des défis de type CTF pour les utilisateurs. Il peut s'agir de défis sur la cryptographie, l'exploitation de failles, la stéganographie, etc.
