@@ -59,4 +59,3 @@ Pour créer un site qui propose des CTF (Capture The Flag), il y a plusieurs asp
    - **SSL** : Assure-toi que ton site est sécurisé avec SSL (HTTPS).
    - **Monitoring** : Utiliser des outils comme Google Analytics ou d'autres outils de monitoring pour suivre le trafic et la performance.
 
-Tu peux commencer avec un projet basique et l’enrichir progressivement avec plus de fonctionnalités et des défis variés. Si tu veux des détails plus spécifiques sur certaines parties (comme la création d'un challenge, le système de scoring, etc.), n'hésite pas à demander !
