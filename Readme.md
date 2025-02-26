@@ -58,3 +58,19 @@
    - **SSL** : Assure-toi que ton site est sécurisé avec SSL (HTTPS).
    - **Monitoring** : Utiliser des outils comme Google Analytics ou d'autres outils de monitoring pour suivre le trafic et la performance.
 
+
+### 8. **Les API**
+
+🚀 Liens vers des APIs et Plateformes CTF Open-Source
+1️⃣ CTFd (API + Interface complète)
+👉 GitHub : https://github.com/CTFd/CTFd
+👉 Docs API : https://docs.ctfd.io/
+
+
+2️⃣ RootTheBox (Alternative Open-Source)
+👉 GitHub : https://github.com/moloch--/RootTheBox
+👉 Démo : https://demo.rootthebox.com/
+
+
+3️⃣ FBCTF (CTF de Facebook - Déprécié mais utile)
+👉 GitHub : https://github.com/facebookarchive/fbctf
